@@ -1,0 +1,15 @@
+TinyButton	KEYWORD1
+TinyMotor	KEYWORD1
+TinyEvery	KEYWORD1
+begin	KEYWORD2
+update	KEYWORD2
+pressed	KEYWORD2
+released	KEYWORD2
+isDown	KEYWORD2
+longPressed	KEYWORD2
+setSpeed	KEYWORD2
+brake	KEYWORD2
+coast	KEYWORD2
+setDeadTime	KEYWORD2
+setRamp	KEYWORD2
+every	KEYWORD2
